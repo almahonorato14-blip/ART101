@@ -1,0 +1,38 @@
+/* Default color of the web page */
+:root {
+    --bg-color: #ffffff;
+    --text-color: #111111;
+}
+
+
+/* Override the variables when .daylight is toggled on */
+body.daylight {
+    --bg-color: #1a1a1a;
+    --text-color: #ffffff;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    text-align: center;
+    /* Default background color */
+    /* background color and text color depend on what mode it is in */
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    /* transition smoothly to please user */
+    transition: background-color 0.3s ease;
+
+}
+
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#output {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}

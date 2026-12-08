@@ -1,0 +1,35 @@
+body {
+
+    background-color: #9adff6; 
+
+    background-image: url("krusty-krab.png"); 
+
+    background-size: cover; 
+
+    background-position: center; 
+
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+
+    padding: 50px; 
+}
+
+.text-container {
+
+    background-color: rgba(43, 58, 74, 0.90); 
+    
+    color: #faf5f5; 
+    
+    padding: 20px;                               
+    max-width: 300px;                            
+    
+    position: fixed;
+    bottom: 30px;                              
+    left: 30px;                                  
+    
+    border-radius: 12px;                         
+    box-shadow: 0 6px 20px rgba(2, 2, 2, 0.766);   
+    
+    font-family: sans-serif;                     
+    line-height: 1.7;                            
+}
